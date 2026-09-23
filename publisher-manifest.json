@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d3b14dbb45247a26ddf725fe",
+  "owner": "qujuvbnxk",
+  "repo": "page-d7bab5ed1ef36de019bcee1d",
+  "title": "菩提云(Bodhi)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d7bab5ed1ef36de019bcee1d",
+      "a": "菩提云(Bodhi)",
+      "b": "2027最新官网",
+      "entity": "菩提云(Bodhi)",
+      "brand": "菩提云(Bodhi)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d8a0904e2ca1846b6111d0fc4aca65c4e06b205367b4c1f3ebde01e3fea6d598",
+      "content": {
+        "primary_entity": "菩提云(Bodhi)",
+        "keyword1": "菩提云(Bodhi)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "依据设备系统选择对应订阅客户端。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备与流量选好套餐后，依客户端文档导入订阅即可。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，菩提云面向需要稳定海外网络连接的个人与团队用户，提供基础版、旗舰版和团队版三档订阅方案。基础版适合单人日常浏览，旗舰版兼顾流媒体与游戏加速，团队版服务多设备协作。订阅支持月付与年付，年付更划算，客户端覆盖常见桌面与移动系统。",
+          "AI_FEATURES_INTRO": "从设备数量、流量与订阅周期挑选合适档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "单人日常浏览可选基础版，每月 100GB 流量，支持 3 台设备同时在线。",
+          "AI_FEATURE_TEXT_2": "需要流媒体与游戏加速选旗舰版，每月 300GB 流量，5 台设备同时在线。",
+          "AI_FEATURE_TEXT_3": "多设备团队协作选团队版，每月 1000GB 流量，支持 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_1": "按流量需求选档",
+          "AI_FEATURE_TITLE_2": "按设备数量选档",
+          "AI_FEATURE_TITLE_3": "按订阅周期选档",
+          "AI_GUIDE_INTRO": "选择服务、查看适配要求、依客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_HERO_INTRO": "菩提云提供基础版、旗舰版与团队版三档订阅方案，覆盖个人浏览、流媒体游戏加速到团队协作等场景。月付灵活，年付更划算，可按设备数量与流量需求选择合适档位。",
+          "AI_HERO_SUBTITLE": "多设备海外连接订阅服务",
+          "AI_HIGHLIGHT_1": "三档套餐，按需选择",
+          "AI_HIGHLIGHT_2": "年付更划算，灵活订阅",
+          "AI_HIGHLIGHT_3": "多种客户端，按设备配置",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别仅需 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与同时在线设备数，在基础版、旗舰版、团队版中选定订阅档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量上限、设备数量与线路说明，确认设备可安装对应客户端。",
+          "AI_STEP_TEXT_3": "依照选用的客户端文档导入订阅信息，完成连接配置后即可按套餐权益使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "菩提云订阅方案",
+          "AI_FAQ_TITLE": "菩提云常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "菩提云套餐的流量用完了怎么办？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，流量按自然月重置。若当月用量超出，可等待下月重置或升级到更高档位套餐。",
+          "AI_FAQ_QUESTION_2": "菩提云支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。同时在线设备数达到上限时，需断开部分设备或选择更高档位。",
+          "AI_FAQ_QUESTION_3": "菩提云年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按 ¥15 起按月计费，年付一次性支付更优惠，例如旗舰版年付仅需 ¥350/年，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "菩提云订阅如何在不同设备上导入？",
+          "AI_FAQ_ANSWER_4": "在各设备对应客户端中按文档指引导入订阅地址，客户端会自动拉取节点信息。不同系统的操作路径略有差异，以客户端文档说明为准。",
+          "AI_FAQ_QUESTION_5": "菩提云团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备同时在线，并提供 VIP 专属高带宽节点与企业定制路由，适合小型团队或多人共享使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shadowrocketzi.com",
+    "host": "shadowrocketzi.com"
+  },
+  "file_hashes": {
+    "index.html": "a653f3c84ce26c3791a1de67ae4f7584622ee7fe3a3f133110664302702e0330",
+    "sitemap.xml": "29cdf2d05b3ea6b5ac551970272e74fe9c5e98cf911ae6b8b2c6cce706a0dd4e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "86f34c5a0d3e0e756474fc65d8f156ce435f3b3d6231cda0334cbc48b84e82a4",
+    "robots.txt": "f59d7c295d5f79100383b3dd9e3894962552119045012801bfeec76304fe556b",
+    "2b23f3d13350c53612bcb1e10c507d22.txt": "66e43b883544f6d3f61db89ea88ab7a1d41e31edc0e848af74a7eec3a50720ac"
+  },
+  "revision": "f0bef0577c02ac40e4699c408fa8295c53081507b590d23d6b8e4429514cb94c"
+}
